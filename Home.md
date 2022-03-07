@@ -2,8 +2,8 @@ Welcome to the pipeline-deploy wiki! This wiki contains all of the information t
 
 ## Hot Topics
 
-* [Installation]
-* [Setting Up the Development Environment]
+* [[Installation]]
+* [[Setting Up the Development Environment]]
 
 ## Still Don't See What You're Looking For?
 Add a [question](https://github.com/Comcast/pipeline-deploy/issues/new?labels=question) using our issues page and one of our maintainers will get back to you.
