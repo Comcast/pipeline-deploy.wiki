@@ -2,7 +2,7 @@ Welcome to the pipeline-deploy wiki! This wiki contains all of the information t
 
 ## Hot Topics
 
-* [[Installation]]
+* [Installation](https://pypi.org/project/pipeline-deploy/)
 * [[Setting Up the Development Environment]]
 
 ## Still Don't See What You're Looking For?
