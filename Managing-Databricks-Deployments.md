@@ -29,3 +29,9 @@ Options:
   --profile TEXT            CLI connection profile to use. The default profile
                             is "DEFAULT".
   -h, --help                Show this message and exit.```
+
+## Example
+
+```
+pipeline-deploy databricks --exclude-jobs=test* --exclude-jobs=temp* --jobs-dir=./jobs --notebooks-dir=./notebooks
+```
