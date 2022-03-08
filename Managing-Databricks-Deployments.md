@@ -28,7 +28,8 @@ Options:
                             actually execute.
   --profile TEXT            CLI connection profile to use. The default profile
                             is "DEFAULT".
-  -h, --help                Show this message and exit.```
+  -h, --help                Show this message and exit.
+```
 
 ## Example
 
